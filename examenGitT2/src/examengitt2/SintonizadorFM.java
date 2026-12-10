@@ -39,6 +39,9 @@ double up(){
     void display(){
         System.out.println(" SINTONIZANDO LA FRECUENCIA "+ frecuencia +" MHz");
     }
+    void display1(){
+        System.out.println(" SINTONIZANDO LA FRECUENCIA "+ frecuencia +" MHz");
+    }
 
 }
 
